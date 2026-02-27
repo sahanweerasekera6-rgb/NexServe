@@ -1,0 +1,22 @@
+{
+    "base_prices": {
+        "software": 90000,
+        "saas": 20000,
+        "hardware": {
+            "Waiter Device 20 inch": 29000,
+            "Cashier Device": 39000,
+            "Printer": 13000,
+            "Kitchen Dashboard Monitor": 45000
+        }
+    },
+    "discounts": {
+        "monthly": 0,
+        "6months": 0.20,
+        "yearly": 0.45
+    },
+    "exchange_rates": {
+        "LKR": 1,
+        "USD": 0.0033,
+        "AUD": 0.0051
+    }
+}

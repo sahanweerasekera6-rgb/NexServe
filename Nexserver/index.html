@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexServe - Technology That Serves Better</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <a href="#hero" class="logo-link">
+                <img src="assets/logo.png" alt="NexServe Logo" class="header-logo">
+            </a>
+            <div class="branding-info">
+                <span class="powered-by">Powered by <span class="blue-text">Nexova IT Solutions</span></span>
+                <div class="header-contact">
+                    <svg class="contact-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l2.21-2.21a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                        </path>
+                    </svg>
+                    <span class="contact-num">+94 77 912 8737</span>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <a href="#roi" class="nav-link-btn">Savings Tracker (ROI)</a>
+            <a href="#pricing" class="nav-link-btn">Pricing</a>
+            <a href="javascript:void(0)" onclick="openContactModal()" class="nav-btn">Request a Demo</a>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-main">
+            <div class="hero-content">
+                <h1>Technology That <br><span class="smoke-container accent" style="overflow: visible;">Serves
+                        Better.<span class="smoke-puff"></span><span class="smoke-puff"></span><span
+                            class="smoke-puff"></span><span class="smoke-puff"></span><span
+                            class="smoke-puff"></span><span class="smoke-puff"></span><span
+                            class="smoke-puff"></span><span class="smoke-puff"></span><span
+                            class="smoke-puff"></span><span class="smoke-puff"></span><span
+                            class="smoke-puff"></span><span class="smoke-puff"></span><span
+                            class="smoke-puff"></span><span class="smoke-puff"></span><span
+                            class="smoke-puff"></span><span class="smoke-puff"></span><span
+                            class="smoke-puff"></span><span class="smoke-puff"></span><span
+                            class="smoke-puff"></span><span class="smoke-puff"></span><span
+                            class="smoke-puff"></span><span class="smoke-puff"></span><span
+                            class="smoke-puff"></span><span class="smoke-puff"></span></span></h1>
+                <p class="fade-in delay">Power your restaurant with <span class="brand-nex">Nex</span><span
+                        class="brand-serve">Serve</span></p>
+
+                <!-- Tiles moved here to go "top" -->
+                <div class="grid benefit-grid">
+                    <div class="card benefit-card">
+                        <div class="glow-bg"></div>
+                        <div class="tile-header">
+                            <div class="icon-small">🛡️</div>
+                            <h3>Loss Control</h3>
+                        </div>
+                        <p>Every gram tracked. Every loss visible.</p>
+                    </div>
+                    <div class="card benefit-card">
+                        <div class="glow-bg"></div>
+                        <div class="tile-header">
+                            <div class="icon-small">⚡</div>
+                            <h3>Zero Downtime</h3>
+                        </div>
+                        <p>Always Connected. Always Secure.</p>
+                    </div>
+                    <div class="card benefit-card">
+                        <div class="glow-bg"></div>
+                        <div class="tile-header">
+                            <div class="icon-small">📦</div>
+                            <h3>Stock Guard</h3>
+                        </div>
+                        <p>Never Run Out. Never Miss a Sale / Instant notifications. Zero surprises.</p>
+                    </div>
+                    <div class="card benefit-card">
+                        <div class="glow-bg"></div>
+                        <div class="tile-header">
+                            <div class="icon-small">🚀</div>
+                            <h3>Rapid Serve</h3>
+                        </div>
+                        <p>From Order to Kitchen - No confusion. No delays. Just smooth service</p>
+                    </div>
+                    <div class="card benefit-card">
+                        <div class="glow-bg"></div>
+                        <div class="tile-header">
+                            <div class="icon-small">📊</div>
+                            <h3>Live Dashboards</h3>
+                        </div>
+                        <p>Monitor your performance from anywhere, in real-time.</p>
+                    </div>
+                    <div class="card benefit-card">
+                        <div class="glow-bg"></div>
+                        <div class="tile-header">
+                            <div class="icon-small">🔒</div>
+                            <h3>Role-Based Access</h3>
+                        </div>
+                        <p>Secure controls and permissions for your entire staff.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-video-wrap fade-in delay">
+                <div class="video-frame">
+                    <video autoplay loop playsinline controls class="hero-local-video">
+                        <source src="assets/hero-video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="video-glow"></div>
+
+                <!-- Hero Buttons Trigger -->
+                <div class="tour-trigger-wrap">
+                    <button class="tour-btn" onclick="startTour()">
+                        <span class="play-icon">▶</span> Product Tour
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Fullscreen Tour Modal -->
+        <div id="tour-modal" class="tour-modal">
+            <div class="tour-close" onclick="closeTour()">&times;</div>
+
+            <div class="tour-viewport">
+                <div class="tour-track" id="tour-track">
+                    <!-- Slide 1 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/1.png" alt="Role based access control">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Role Based Access</h3>
+                                <p>Control who sees what. Secure your business data.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/2.png" alt="Take Orders in Seconds">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Rapid Ordering</h3>
+                                <p>Take Orders in Seconds. Serve Smiles Faster.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/3.PNG" alt="Empower Your Team">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Team Control</h3>
+                                <p>Empower Your Team. Control Access. Run Smarter.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 4 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/4.PNG" alt="Never Run Out">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Stock Guard</h3>
+                                <p>Never Run Out. Never Miss a Sale / Instant notifications. Zero surprises.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 5 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/5.jpg" alt="Instant Order Routing">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Direct Routing</h3>
+                                <p>Instant Order Routing. Zero Confusion.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 6 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/6.png" alt="Every Order Payment">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Full Transparency</h3>
+                                <p>Every Order. Every Payment. Fully Transparent.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 7 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/7.png" alt="Table to Ticket">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Smooth Flow</h3>
+                                <p>From Table to Ticket in One Smooth Flow.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 8 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/8.PNG" alt="Turn Every Sale into Decisions">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Smart Analytics</h3>
+                                <p>Turn Every Sale into Smart Decisions.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 9 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/9.png" alt="See Every Table">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Floor Plan</h3>
+                                <p>See Every Table. Maximize Every Seat.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 10 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/10.PNG" alt="Manage Multiple Branches">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Multi-Branch</h3>
+                                <p>Manage Multiple Branches. Operate as One.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 11 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/11.PNG" alt="Automated Tax">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Auto Billing</h3>
+                                <p>Automated Tax & Service. Perfect Bills, Every Time.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 12 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/12.PNG" alt="Professional Receipts">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Transparent Receipts</h3>
+                                <p>Professional Receipts. Complete Transparency.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 13 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/13.PNG" alt="No Missed Prints">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Reliable Printing</h3>
+                                <p>No Missed Prints. No Missed Orders.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 14 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/14.PNG" alt="Color Themes">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Theme Customization</h3>
+                                <p>Switch between color themes.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 15 -->
+                    <div class="tour-slide">
+                        <div class="tour-img-wrapper">
+                            <img src="assets/tour/15.PNG" alt="Real-Time Insights">
+                            <div class="tour-tooltip">
+                                <div class="tour-arrow"></div>
+                                <h3>Live Insights</h3>
+                                <p>Real-Time Insights. Real-Time Control.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-progress">
+                <div class="progress-bar" id="tour-progress-bar"></div>
+            </div>
+
+            <div class="tour-controls">
+                <button onclick="prevSlide()">Previous</button>
+                <div class="tour-step-indicator"><span id="current-step">1</span> / 15</div>
+                <button onclick="nextSlide()">Next</button>
+            </div>
+        </div>
+
+        <!-- Lightbox for Maximizing -->
+        <div id="lightbox" class="lightbox" onclick="this.classList.remove('active')">
+            <img id="lightbox-img" src="" alt="Maximized View">
+            <div class="close-lightbox">&times;</div>
+        </div>
+
+        <div class="section-nav bottom fade-in">
+            <a href="#roi" class="nav-arrow down">↓</a>
+        </div>
+    </section>
+
+    <section id="roi" class="section">
+        <div class="container">
+            <div class="section-nav-inline fade-in">
+                <a href="#hero" class="nav-arrow up">↑</a>
+                <a href="#pricing" class="nav-arrow down">↓</a>
+            </div>
+            <span class="badge">Savings Tracker</span>
+            <h2>See the Impact in Real Time</h2>
+            <p class="roi-subtext">Enter your numbers below and instantly see your monthly and annual savings you can
+                gain through <span class="brand-nex">Nex</span><span class="brand-serve">Serve</span>.</p>
+
+            <div class="roi-device">
+                <!-- LEFT SIDE: INPUTS -->
+                <div class="roi-inputs">
+                    <div class="roi-inputs-header">
+                        <h3>Your Restaurant Details</h3>
+                        <div class="currency-toggle-segmented" id="roi-currency-toggle">
+                            <input type="radio" name="roiCurrency" value="LKR" id="roi-lkr" checked
+                                onchange="updateROI()">
+                            <label for="roi-lkr">LKR</label>
+                            <input type="radio" name="roiCurrency" value="USD" id="roi-usd" onchange="updateROI()">
+                            <label for="roi-usd">USD</label>
+                            <input type="radio" name="roiCurrency" value="AUD" id="roi-aud" onchange="updateROI()">
+                            <label for="roi-aud">AUD</label>
+                            <div class="toggle-slider"></div>
+                        </div>
+                    </div>
+                    <div class="input-grid">
+                        <div class="input-group">
+                            <label>Avg. Orders / Day</label>
+                            <input type="number" id="dailyOrders" value="100" oninput="updateROI()">
+                        </div>
+                        <div class="input-group">
+                            <label>Avg. Bill Value</label>
+                            <input type="number" id="billValue" value="2500" oninput="updateROI()">
+                        </div>
+                        <div class="input-group">
+                            <label>Days Open / Month</label>
+                            <input type="number" id="daysOpen" value="30" oninput="updateROI()">
+                        </div>
+                        <div class="input-group">
+                            <label>Monthly Food Cost</label>
+                            <input type="number" id="foodCost" value="500000" oninput="updateROI()">
+                        </div>
+                        <div class="input-group">
+                            <label>Monthly Staff Cost</label>
+                            <input type="number" id="staffCost" value="300000" oninput="updateROI()">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE: ANIMATED RESULTS -->
+                <div class="roi-results-pane">
+                    <div class="results-header">
+                        <h3>Projected Monthly Benefit <span class="profit-arrow">↑</span></h3>
+                    </div>
+
+                    <div class="comparison-grid">
+                        <div class="comp-box">
+                            <span class="comp-label">Net Monthly Profit Increase</span>
+                            <span class="comp-value glow-text" id="netMonthlyProfitResult">0</span>
+                        </div>
+                        <div class="comp-box highlight">
+                            <span class="comp-label">Annual Profit Increase</span>
+                            <span class="comp-value glow-text" id="annualProfitResult">0</span>
+                        </div>
+                    </div>
+
+                    <div class="profit-growth-accent">
+                        <span class="growth-label">Projected Profit Growth</span>
+                        <span class="growth-value" id="profitGrowthPercent">0%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="pricing-section">
+        <div class="pricing-container">
+            <div class="section-nav-inline fade-in">
+                <a href="#roi" class="nav-arrow up">↑</a>
+            </div>
+            <h2 class="fade-in">Pricing <span id="config-status"
+                    style="font-size: 0.4em; vertical-align: middle; opacity: 0.7; margin-left: 10px;"></span></h2>
+            <p class="fade-in delay" style="max-width: 800px; margin: 0 auto 10px; line-height: 1.4; font-size: 14px;">
+                Customize your <span class="brand-nex">Nex</span><span class="brand-serve">Serve</span> investment by
+                selecting your preferred currency, hardware devices, and
+                subscription plan.
+                Your total one time cost and monthly investment are calculated instantly for complete clarity and
+                transparency.
+            </p>
+
+            <div class="currency-toggle-wrapper fade-in delay2">
+                <span class="currency-label">Currency:</span>
+                <div class="currency-toggle-segmented" id="pricing-currency-toggle">
+                    <input type="radio" name="pricingCurrency" value="LKR" id="pr-lkr" checked
+                        onchange="updatePricing()">
+                    <label for="pr-lkr">LKR</label>
+                    <input type="radio" name="pricingCurrency" value="USD" id="pr-usd" onchange="updatePricing()">
+                    <label for="pr-usd">USD</label>
+                    <input type="radio" name="pricingCurrency" value="AUD" id="pr-aud" onchange="updatePricing()">
+                    <label for="pr-aud">AUD</label>
+                    <div class="toggle-slider"></div>
+                </div>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Software Block -->
+                <div class="pricing-card main-card animation-step">
+                    <div class="glow-bg"></div>
+                    <div class="card-header">
+                        <h3>Software Product</h3>
+                    </div>
+                    <div class="price-value" id="price-software">Rs. 50,000</div>
+                    <p class="price-type">One-time cost</p>
+                </div>
+
+                <!-- Hardware Grid -->
+                <div class="hardware-config pricing-card animation-step">
+                    <div class="glow-bg"></div>
+                    <h3>Hardware Selection</h3>
+
+                    <div id="dynamic-hardware-list">
+                        <!-- Items will be generated here by script.js -->
+                    </div>
+
+                    <div class="hardware-total-row">
+                        <span>Hardware Total:</span>
+                        <span id="hardware-total-value">Rs. 0</span>
+                    </div>
+                </div>
+
+                <!-- SaaS Block -->
+                <div class="pricing-card recurring-card animation-step">
+                    <div class="glow-bg"></div>
+                    <div class="card-header">
+                        <h3>Subscription Fee</h3>
+                    </div>
+                    <p class="service-desc">Hosting + DB + Support</p>
+
+                    <div class="billing-selectors">
+                        <label class="billing-radio">
+                            <input type="radio" name="billingCycle" value="1" checked onchange="updatePricing()">
+                            <span>Monthly</span>
+                        </label>
+                        <label class="billing-radio">
+                            <input type="radio" name="billingCycle" value="6" onchange="updatePricing()">
+                            <span id="label-6months">6 Months (20% Off)</span>
+                        </label>
+                        <label class="billing-radio">
+                            <input type="radio" name="billingCycle" value="12" onchange="updatePricing()">
+                            <span id="label-yearly">Yearly (35% Off)</span>
+                        </label>
+                    </div>
+
+                    <div class="price-value" id="price-saas">Rs. 10,000</div>
+                    <p class="price-type" id="saas-period">per month</p>
+                    <p class="savings-amount" id="saas-savings"></p>
+                </div>
+            </div>
+
+            <!-- Total Summary Bar -->
+            <div class="pricing-summary animation-step">
+                <div class="summary-item">
+                    <span class="summary-label">Total One Time Cost:</span>
+                    <span class="summary-value" id="total-upfront">Rs. 92,000</span>
+                </div>
+                <div class="summary-item">
+                    <span class="summary-label">Monthly Cost (Per Month):</span>
+                    <span class="summary-value" id="total-monthly-saas">Rs. 10,000</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section dark">
+        <h2>Ready to Serve Smarter?</h2>
+        <button class="primary" onclick="openContactModal()">Request a Demo</button>
+    </section>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="modal-overlay">
+        <div class="modal-content contact-modal-content">
+            <button class="close-modal stylish-close" onclick="closeContactModal()">&times;</button>
+            <div id="contact-form-container">
+                <h2 class="animation-step">Request a Demo</h2>
+                <p class="animation-step">Share your details and our team will reach out to you.</p>
+                <form id="contact-form">
+                    <input type="hidden" name="access_key" value="c17ac5bd-7e14-427a-98a2-b8502ed61397">
+                    <div class="input-group animation-step">
+                        <label for="contact-name">Name</label>
+                        <input type="text" id="contact-name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="input-group animation-step">
+                        <label for="contact-restaurant">Restaurant Name</label>
+                        <input type="text" id="contact-restaurant" name="restaurant" placeholder="My Restaurant">
+                    </div>
+                    <div class="input-group animation-step">
+                        <label for="contact-email">Email</label>
+                        <input type="email" id="contact-email" name="email" placeholder="john@example.com">
+                    </div>
+                    <div class="input-group animation-step">
+                        <label for="contact-phone">Phone</label>
+                        <input type="tel" id="contact-phone" name="phone" required placeholder="+94 7X XXX XXXX">
+                    </div>
+                    <div class="input-group animation-step">
+                        <label for="contact-question">Question</label>
+                        <textarea id="contact-question" name="question" placeholder="How can we help?"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn highlight-btn animation-step">Send Request</button>
+                </form>
+            </div>
+            <div id="contact-success" class="success-message" style="display: none;">
+                <div class="success-icon">✓</div>
+                <h2>Request received.</h2>
+                <p>We’ll be in touch soon.</p>
+                <button class="primary" onclick="closeContactModal()">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 <span class="brand-nex">Nex</span><span class="brand-serve">Serve</span>. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
